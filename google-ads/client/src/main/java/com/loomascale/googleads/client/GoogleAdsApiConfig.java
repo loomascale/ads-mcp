@@ -10,7 +10,7 @@ public record GoogleAdsApiConfig(String apiVersion, String developerToken) {
   // Google's API is versioned in the URL path and old versions are switched off on a
   // published schedule, so this is a value a deployment must be able to change without
   // waiting for a release.
-  public static final String DEFAULT_API_VERSION = "v21";
+  public static final String DEFAULT_API_VERSION = "v26";
 
   public GoogleAdsApiConfig {
     if (apiVersion == null || apiVersion.isBlank()) {
