@@ -38,7 +38,7 @@ spring:
 google-ads:
   # Google versions the API in the URL path and switches old versions off on a published
   # schedule, so this must be changeable without waiting for a release.
-  api-version: v21
+  api-version: v26
   # Where Google sends the browser back. Must exactly match a redirect URI registered on
   # the OAuth client, or Google refuses with redirect_uri_mismatch.
   redirect-uri: http://localhost:8080/connect/google/callback

@@ -151,7 +151,7 @@ Put TLS in front of it. Report vulnerabilities privately: see [SECURITY.md](../S
 
 | google-ads-mcp | mcp-core | Google Ads API | Java |
 |---|---|---|---|
-| 0.1.x | 0.1.x | v21 | 21+ |
+| 0.1.x | 0.1.x | v26 | 21+ |
 
 ## Where this comes from
 
